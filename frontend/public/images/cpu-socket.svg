@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#d8b36f" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#2b8c7d" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#141111" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ebd29e"/>
+      <stop offset="55%" stop-color="#d8b36f"/>
+      <stop offset="100%" stop-color="#9e7a3a"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d2724"/>
+      <stop offset="100%" stop-color="#181513"/>
+    </linearGradient>
+    <linearGradient id="pcb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#211c19"/>
+      <stop offset="100%" stop-color="#110e0d"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d8b36f" stroke-opacity="0.06" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#141111"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+  <rect width="100%" height="100%" fill="url(#glow)"/>
+
+  <!-- LGA Socket base -->
+  <rect x="190" y="135" width="420" height="330" rx="22" fill="url(#pcb)" stroke="#d8b36f" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="240" y="175" width="320" height="250" rx="14" fill="#181412" stroke="url(#gold)" stroke-width="2.5"/>
+  <!-- Gold pins grid -->
+  <g fill="#d8b36f" fill-opacity="0.35">
+    <circle cx="268" cy="200" r="3"/><circle cx="268" cy="222" r="3"/><circle cx="268" cy="244" r="3"/><circle cx="268" cy="266" r="3"/><circle cx="268" cy="288" r="3"/><circle cx="268" cy="310" r="3"/><circle cx="268" cy="332" r="3"/><circle cx="268" cy="354" r="3"/><circle cx="268" cy="376" r="3"/><circle cx="268" cy="398" r="3"/><circle cx="290" cy="200" r="3"/><circle cx="290" cy="222" r="3"/><circle cx="290" cy="244" r="3"/><circle cx="290" cy="266" r="3"/><circle cx="290" cy="288" r="3"/><circle cx="290" cy="310" r="3"/><circle cx="290" cy="332" r="3"/><circle cx="290" cy="354" r="3"/><circle cx="290" cy="376" r="3"/><circle cx="290" cy="398" r="3"/><circle cx="312" cy="200" r="3"/><circle cx="312" cy="222" r="3"/><circle cx="312" cy="244" r="3"/><circle cx="312" cy="266" r="3"/><circle cx="312" cy="288" r="3"/><circle cx="312" cy="310" r="3"/><circle cx="312" cy="332" r="3"/><circle cx="312" cy="354" r="3"/><circle cx="312" cy="376" r="3"/><circle cx="312" cy="398" r="3"/><circle cx="334" cy="200" r="3"/><circle cx="334" cy="222" r="3"/><circle cx="334" cy="244" r="3"/><circle cx="334" cy="266" r="3"/><circle cx="334" cy="288" r="3"/><circle cx="334" cy="310" r="3"/><circle cx="334" cy="332" r="3"/><circle cx="334" cy="354" r="3"/><circle cx="334" cy="376" r="3"/><circle cx="334" cy="398" r="3"/><circle cx="356" cy="200" r="3"/><circle cx="356" cy="222" r="3"/><circle cx="356" cy="244" r="3"/><circle cx="356" cy="266" r="3"/><circle cx="356" cy="288" r="3"/><circle cx="356" cy="310" r="3"/><circle cx="356" cy="332" r="3"/><circle cx="356" cy="354" r="3"/><circle cx="356" cy="376" r="3"/><circle cx="356" cy="398" r="3"/><circle cx="378" cy="200" r="3"/><circle cx="378" cy="222" r="3"/><circle cx="378" cy="244" r="3"/><circle cx="378" cy="266" r="3"/><circle cx="378" cy="288" r="3"/><circle cx="378" cy="310" r="3"/><circle cx="378" cy="332" r="3"/><circle cx="378" cy="354" r="3"/><circle cx="378" cy="376" r="3"/><circle cx="378" cy="398" r="3"/><circle cx="400" cy="200" r="3"/><circle cx="400" cy="222" r="3"/><circle cx="400" cy="244" r="3"/><circle cx="400" cy="266" r="3"/><circle cx="400" cy="288" r="3"/><circle cx="400" cy="310" r="3"/><circle cx="400" cy="332" r="3"/><circle cx="400" cy="354" r="3"/><circle cx="400" cy="376" r="3"/><circle cx="400" cy="398" r="3"/><circle cx="422" cy="200" r="3"/><circle cx="422" cy="222" r="3"/><circle cx="422" cy="244" r="3"/><circle cx="422" cy="266" r="3"/><circle cx="422" cy="288" r="3"/><circle cx="422" cy="310" r="3"/><circle cx="422" cy="332" r="3"/><circle cx="422" cy="354" r="3"/><circle cx="422" cy="376" r="3"/><circle cx="422" cy="398" r="3"/><circle cx="444" cy="200" r="3"/><circle cx="444" cy="222" r="3"/><circle cx="444" cy="244" r="3"/><circle cx="444" cy="266" r="3"/><circle cx="444" cy="288" r="3"/><circle cx="444" cy="310" r="3"/><circle cx="444" cy="332" r="3"/><circle cx="444" cy="354" r="3"/><circle cx="444" cy="376" r="3"/><circle cx="444" cy="398" r="3"/><circle cx="466" cy="200" r="3"/><circle cx="466" cy="222" r="3"/><circle cx="466" cy="244" r="3"/><circle cx="466" cy="266" r="3"/><circle cx="466" cy="288" r="3"/><circle cx="466" cy="310" r="3"/><circle cx="466" cy="332" r="3"/><circle cx="466" cy="354" r="3"/><circle cx="466" cy="376" r="3"/><circle cx="466" cy="398" r="3"/><circle cx="488" cy="200" r="3"/><circle cx="488" cy="222" r="3"/><circle cx="488" cy="244" r="3"/><circle cx="488" cy="266" r="3"/><circle cx="488" cy="288" r="3"/><circle cx="488" cy="310" r="3"/><circle cx="488" cy="332" r="3"/><circle cx="488" cy="354" r="3"/><circle cx="488" cy="376" r="3"/><circle cx="488" cy="398" r="3"/><circle cx="510" cy="200" r="3"/><circle cx="510" cy="222" r="3"/><circle cx="510" cy="244" r="3"/><circle cx="510" cy="266" r="3"/><circle cx="510" cy="288" r="3"/><circle cx="510" cy="310" r="3"/><circle cx="510" cy="332" r="3"/><circle cx="510" cy="354" r="3"/><circle cx="510" cy="376" r="3"/><circle cx="510" cy="398" r="3"/><circle cx="532" cy="200" r="3"/><circle cx="532" cy="222" r="3"/><circle cx="532" cy="244" r="3"/><circle cx="532" cy="266" r="3"/><circle cx="532" cy="288" r="3"/><circle cx="532" cy="310" r="3"/><circle cx="532" cy="332" r="3"/><circle cx="532" cy="354" r="3"/><circle cx="532" cy="376" r="3"/><circle cx="532" cy="398" r="3"/>
+  </g>
+  <!-- Elevated CPU IHS -->
+  <g transform="translate(0,-38)">
+    <rect x="275" y="190" width="250" height="220" rx="18" fill="url(#metal)" stroke="url(#gold)" stroke-width="3.2"/>
+    <rect x="302" y="218" width="196" height="164" rx="12" fill="#231e1b" stroke="#ebd29e" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="338" y="250" width="124" height="100" rx="8" fill="#d8b36f" fill-opacity="0.16" stroke="url(#gold)" stroke-width="2"/>
+    <!-- Alignment triangle -->
+    <polygon points="288,396 306,396 288,378" fill="url(#gold)"/>
+    <!-- Circuit traces -->
+    <path d="M338,275 H302 M338,325 H302 M462,275 H498 M462,325 H498 M375,250 V218 M425,250 V218 M375,350 V382 M425,350 V382" stroke="#2b8c7d" stroke-opacity="0.7" stroke-width="2"/>
+  </g>
+  <!-- Retention arms -->
+  <path d="M210,165 V440" stroke="#d8b36f" stroke-opacity="0.6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M590,165 V440" stroke="#d8b36f" stroke-opacity="0.6" stroke-width="6" stroke-linecap="round"/>
+</svg>

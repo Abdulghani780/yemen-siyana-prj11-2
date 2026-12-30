@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#d8b36f" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#2b8c7d" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#141111" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ebd29e"/>
+      <stop offset="55%" stop-color="#d8b36f"/>
+      <stop offset="100%" stop-color="#9e7a3a"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d2724"/>
+      <stop offset="100%" stop-color="#181513"/>
+    </linearGradient>
+    <linearGradient id="pcb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#211c19"/>
+      <stop offset="100%" stop-color="#110e0d"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d8b36f" stroke-opacity="0.06" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#141111"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+  <rect width="100%" height="100%" fill="url(#glow)"/>
+
+  <!-- Thin LCD panel -->
+  <g transform="translate(115,95)">
+    <rect x="0" y="0" width="570" height="335" rx="18" fill="url(#metal)" stroke="url(#gold)" stroke-width="2.5"/>
+    <rect x="24" y="24" width="522" height="287" rx="8" fill="#101313" stroke="#2b8c7d" stroke-opacity="0.65" stroke-width="1.6"/>
+    <!-- Subtle geometric wave / calibration grid -->
+    <path d="M60,240 Q180,140 295,195 T510,120" fill="none" stroke="url(#gold)" stroke-opacity="0.55" stroke-width="2.5"/>
+    <circle cx="295" cy="195" r="8" fill="#2b8c7d"/>
+  </g>
+  <!-- eDP 30/40-pin ribbon connector at bottom -->
+  <g transform="translate(320,430)">
+    <rect x="40" y="0" width="80" height="72" rx="4" fill="#9e7a3a" fill-opacity="0.7" stroke="url(#gold)" stroke-width="2"/>
+    <rect x="18" y="72" width="124" height="32" rx="6" fill="#231e1b" stroke="#2b8c7d" stroke-width="2"/>
+    <g fill="url(#gold)">
+      <rect x="30" y="82" width="4" height="12" rx="1"/><rect x="40" y="82" width="4" height="12" rx="1"/><rect x="50" y="82" width="4" height="12" rx="1"/><rect x="60" y="82" width="4" height="12" rx="1"/><rect x="70" y="82" width="4" height="12" rx="1"/><rect x="80" y="82" width="4" height="12" rx="1"/><rect x="90" y="82" width="4" height="12" rx="1"/><rect x="100" y="82" width="4" height="12" rx="1"/><rect x="110" y="82" width="4" height="12" rx="1"/><rect x="120" y="82" width="4" height="12" rx="1"/>
+    </g>
+  </g>
+</svg>

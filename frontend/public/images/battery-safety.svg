@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#d8b36f" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#2b8c7d" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#141111" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ebd29e"/>
+      <stop offset="55%" stop-color="#d8b36f"/>
+      <stop offset="100%" stop-color="#9e7a3a"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d2724"/>
+      <stop offset="100%" stop-color="#181513"/>
+    </linearGradient>
+    <linearGradient id="pcb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#211c19"/>
+      <stop offset="100%" stop-color="#110e0d"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d8b36f" stroke-opacity="0.06" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#141111"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+  <rect width="100%" height="100%" fill="url(#glow)"/>
+
+  <g transform="translate(115,155)">
+    <rect x="0" y="0" width="570" height="290" rx="22" fill="url(#pcb)" stroke="url(#gold)" stroke-width="2.6"/>
+    <!-- 4 Li-Polymer Cells -->
+    <rect x="28" y="30" width="118" height="230" rx="12" fill="#1e1a18" stroke="#d8b36f" stroke-opacity="0.45" stroke-width="1.6"/><rect x="160" y="30" width="118" height="230" rx="12" fill="#1e1a18" stroke="#d8b36f" stroke-opacity="0.45" stroke-width="1.6"/><rect x="292" y="30" width="118" height="230" rx="12" fill="#1e1a18" stroke="#d8b36f" stroke-opacity="0.45" stroke-width="1.6"/><rect x="424" y="30" width="118" height="230" rx="12" fill="#1e1a18" stroke="#d8b36f" stroke-opacity="0.45" stroke-width="1.6"/>
+    <!-- BMS circuit strip along bottom -->
+    <rect x="28" y="254" width="514" height="18" rx="4" fill="#151c1a" stroke="#2b8c7d" stroke-width="1.8"/>
+    <!-- Shield/charge icon centered -->
+    <circle cx="285" cy="145" r="46" fill="#141111" stroke="url(#gold)" stroke-width="2.4"/>
+    <path d="M292,122 L274,148 H288 L280,170" fill="none" stroke="#ebd29e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Multi-pin wire harness -->
+    <rect x="235" y="-28" width="100" height="28" rx="6" fill="#231e1b" stroke="#2b8c7d" stroke-width="2"/>
+    <line x1="255" y1="-28" x2="255" y2="-54" stroke="#d8b36f" stroke-width="4"/>
+    <line x1="275" y1="-28" x2="275" y2="-54" stroke="#2b8c7d" stroke-width="4"/>
+    <line x1="295" y1="-28" x2="295" y2="-54" stroke="#d8b36f" stroke-width="4"/>
+    <line x1="315" y1="-28" x2="315" y2="-54" stroke="#2b8c7d" stroke-width="4"/>
+  </g>
+</svg>
